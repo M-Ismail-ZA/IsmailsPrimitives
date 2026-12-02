@@ -26,7 +26,7 @@ investing, insurance, and consulting, see the
 [companion website](https://m-ismail-za.github.io/IsmailsPrimitives/) — this
 README stays close to the formalization itself.
 
-The theory identifies six structural primitives that any decision-maker —
+This theory identifies six structural primitives that any decision-maker —
 a person, an institution, or a machine — must possess to achieve sublinear
 regret in a broad, yet precisely defined union class of partially observable environments under
 uncertainty (the paper defines the specific environment class **Class C**), and
