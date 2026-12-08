@@ -499,7 +499,7 @@ Decisional Integrity is the property a structure has when, in a Class C
 environment, it possesses all six primitives. The Field is the documentation for
 that idea: the question, the definition, the argument, the standard for assessing
 it, and the evidence that motivates it. Every theorem it uses rests on this
-repository.
+repository, Ismail's Primitives.
 
 - Decisional Integrity: [github.com/decisional-integrity/Field](https://github.com/decisional-integrity/Field)
 - Site: [decisional-integrity.github.io/Field](https://decisional-integrity.github.io/Field/)
@@ -565,6 +565,6 @@ noticed as a recurring pattern in his own decision-making in September
 The proof was built in Lean 4 and every claim is checked by the kernel
 deterministically. Ismail then learned Mathlib well enough to produce this
 repository's 12,667 lines, and, as a byproduct of the learning itself,
-[Ismail's Glossary](#related-project-ismails-glossary).
+[Ismail's Glossary](#related-project-ismails-glossary). 
 
 Email: <literacity@outlook.com> · ORCID: [0009-0000-3713-7105](https://orcid.org/0009-0000-3713-7105) · [LinkedIn](https://www.linkedin.com/in/researcher-adaptationtheory/)
