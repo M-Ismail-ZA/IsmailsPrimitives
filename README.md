@@ -16,7 +16,7 @@
 
 **What must a decision-maker get right, structurally, to avoid failure under uncertainty?**
 
-A complete Lean 4 / Mathlib formalization of **Ismail's Primitives**: a
+The complete Lean 4 / Mathlib formalization of **Ismail's Primitives**: a
 functional theory of necessity, independence, and sequential dependence for
 adaptive decision-making under uncertainty. This repository is the formal,
 machine-checked companion to the paper of the same name — published on
